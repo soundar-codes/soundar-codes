@@ -1,154 +1,95 @@
-\<!-- ================= HEADER ================= -->
+# Soundar M
 
-\<div align="center">
+**AI Security Developer | Cybersecurity Enthusiast | Software Engineer**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090D1A,50:123B69,100:6C3CE7&height=200&section=header&text=SOUNDAR%20M&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=AI%20SECURITY%20DEVELOPER%20%7C%20CYBERSECURITY%20%7C%20SOFTWARE%20ENGINEERING&descSize=13&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:090D1A,50:123B69,100:6C3CE7\&height=200\&section=header\&text=SOUNDAR%20M\&fontSize=55\&fontColor=FFFFFF\&fontAlignY=38\&desc=AI%20SECURITY%20DEVELOPER%20%7C%20CYBERSECURITY%20%7C%20SOFTWARE%20ENGINEERING\&descSize=13\&descAlignY=60\&animation=fadeIn)" width="100%" alt="Soundar M profile banner"/>
+Computer Science Engineering student focused on building secure, intelligent and reliable software solutions. Interested in AI-driven security, machine learning and full-stack development.
 
-\<a href="[https://soundar-portfolio.vercel.app/](https://soundar-portfolio.vercel.app/)">
-\<img src="[https://img.shields.io/badge/PORTFOLIO-Visit-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-Visit-8B5CF6?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/soundar-m-922668323/](https://www.linkedin.com/in/soundar-m-922668323/)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-\</a>
-\<a href="mailto\:kit28.24cs164\@gmail.com">
-\<img src="[https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
-\</a>
-
-\</div>
+[Portfolio](https://soundar-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/soundar-m-922668323/) · [Email](mailto:kit28.24cs164@gmail.com)
 
 ---
 
-## `01` — About Me
+## About
 
-I'm **Soundar M**, a Computer Science Engineering student passionate about building secure, intelligent and practical software solutions.
+- Pursuing Computer Science and Engineering.
+- Interested in Artificial Intelligence, Cybersecurity and Software Engineering.
+- Developing privacy-focused security applications and practical software systems.
+- Exploring machine learning, backend architecture and cloud technologies.
+- Continuously improving problem-solving skills and data structures and algorithms.
 
-- 🔐 Interested in AI Security and Cybersecurity.
-- 🤖 Exploring Machine Learning and AI-powered security systems.
-- 💻 Developing real-world applications and security-focused projects.
-- 🧠 Strengthening problem-solving, DSA and software engineering skills.
-- ☁️ Exploring Backend Development and Cloud Technologies.
+**Current focus:** AI-powered security systems and privacy-preserving machine learning.
 
-**Current Focus:** Building privacy-first AI security applications.
+## Technical Skills
 
----
+| Category | Technologies |
+|---|---|
+| Languages | C++, Python, Java, JavaScript |
+| Frontend | HTML, CSS, React, Next.js |
+| Backend | Node.js, Express |
+| Databases | PostgreSQL, MySQL, SQL |
+| AI / ML | Machine Learning, ONNX Runtime |
+| Tools | Git, GitHub, Linux |
 
-## `02` — Technical Expertise
+## Selected Projects
 
-\<div align="center">
+### Cyber Shield AI
+**Privacy-focused AI-powered scam and phishing detection**
 
-### Programming Languages
+A Chrome extension designed to identify suspicious and scam-related content using machine learning, with an emphasis on local inference and user privacy.
 
-\<img src="[https://skillicons.dev/icons?i=cpp,python,java,js&theme=dark](https://skillicons.dev/icons?i=cpp,python,java,js\&theme=dark)" alt="Programming languages"/>
+`JavaScript` `ONNX Runtime` `Machine Learning`
 
-### Web Development
+[Source Code](https://github.com/soundar-codes/Cyber_Shield_Ai-final)
 
-\<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express&theme=dark](https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,express\&theme=dark)" alt="Web development"/>
+### ExamForge
+**Online Examination and Coding Assessment Platform**
 
-### Database & Tools
+A full-stack examination platform featuring coding assessments, automated code evaluation, examination monitoring and role-based workflows.
 
-\<img src="[https://skillicons.dev/icons?i=postgres,mysql,git,github,linux,vscode&theme=dark](https://skillicons.dev/icons?i=postgres,mysql,git,github,linux,vscode\&theme=dark)" alt="Tools and databases"/>
+`Next.js` `TypeScript` `PostgreSQL` `Redis`
 
-\</div>
+[Source Code](https://github.com/soundar-codes/ExamForge)
 
----
+### Shared House Mess Management
+**Digital management system for shared accommodation**
 
-## `03` — Featured Projects
+A web application for managing shared-house mess operations and related expenses.
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+`React` `Express` `PostgreSQL`
 
-### 🛡️ Cyber Shield AI
+[Live Application](https://shared-house-mess-management.vercel.app/)
 
-AI-powered Chrome extension designed to identify scam and phishing content.
+### Backend X-Ray
+**Backend security and development project**
 
-- On-device AI inference
-- Privacy-focused detection
-- Browser security protection
-
-**Stack:** JavaScript · ONNX Runtime · Machine Learning
-
-\<a href="[https://github.com/soundar-codes/Cyber_Shield_Ai-final](https://github.com/soundar-codes/Cyber_Shield_Ai-final)">VIEW PROJECT →\</a>
-
-\</td> \<td width="50%" valign="top">
-
-### 💻 ExamForge
-
-A modern online examination platform with coding assessments and automated evaluation.
-
-- Online coding examinations
-- Automated code evaluation
-- Examination monitoring
-- Teacher and student workflows
-
-**Stack:** Next.js · TypeScript · PostgreSQL · Redis
-
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
-
-### 🔍 Backend X-Ray
-
-A backend-focused project exploring software security and technical development.
-
-**Focus:** Backend Development · Security
-
-\</td> \<td width="50%" valign="top">
-
-### ⚡ HackEye
-
-A cybersecurity-focused development project demonstrating practical security-oriented problem solving.
-
-**Focus:** Cybersecurity · Software Development
-
-\</td>
-\</tr>
-\</table>
+Exploring backend technologies and security-focused development.
 
 ---
 
-## `04` — GitHub Analytics
+## Achievements & Research
 
-\<div align="center">
+- **3rd Prize – 24-Hour Hackathon:** Developed Cyber Shield AI at St. Joseph's College of Engineering, Chennai.
+- **Prize Award:** Received ₹5,000 for the hackathon achievement.
+- **Project Incubation:** Received support through Vidya Incubation Center.
+- **IEEE Conference:** Presented research at an IEEE conference.
+- **Research:** Worked on RAG Poisoning Detection.
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=soundar-codes&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=soundar-codes\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics"/>
+## Currently Learning
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=soundar-codes&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=soundar-codes\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages"/>
-
-\</div>
-
----
-
-## `05` — Achievements & Recognition
-
-- 🥉 **3rd Prize – 24-Hour Hackathon:** Cyber Shield AI, St. Joseph's College of Engineering, Chennai.
-- 💰 **₹5,000 Prize Recognition** for the hackathon project.
-- 🚀 **Vidya Incubation Center:** Project incubation support.
-- 📄 **IEEE Conference:** Research paper presentation.
-- 🤖 **RAG Poisoning Detection:** Research and development experience.
+- Advanced Data Structures and Algorithms.
+- AI and Machine Learning model development.
+- Cybersecurity and AI security.
+- Scalable backend systems and cloud technologies.
 
 ---
 
-## `06` — Beyond Coding
+## Connect
 
-- Exploring emerging AI security technologies.
-- Learning how to build reliable and privacy-preserving applications.
-- Practising data structures and algorithms.
-- Turning ideas into working software projects.
+| Platform | Link |
+|---|---|
+| Portfolio | [soundar-portfolio.vercel.app](https://soundar-portfolio.vercel.app/) |
+| LinkedIn | [Soundar M](https://www.linkedin.com/in/soundar-m-922668323/) |
+| Email | [Contact me](mailto:kit28.24cs164@gmail.com) |
 
 ---
 
-\<div align="center">
-
-### CONNECT • COLLABORATE • CREATE
-
-\<a href="[https://soundar-portfolio.vercel.app/](https://soundar-portfolio.vercel.app/)">Portfolio\</a> •
-\<a href="[https://www.linkedin.com/in/soundar-m-922668323/](https://www.linkedin.com/in/soundar-m-922668323/)">LinkedIn\</a> •
-\<a href="mailto\:kit28.24cs164\@gmail.com">Email\</a>
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6C3CE7,50:123B69,100:090D1A&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6C3CE7,50:123B69,100:090D1A\&height=110\&section=footer)" width="100%" alt="Footer"/>
-
-**Building intelligent solutions. Strengthening digital security.**
-
-\</div>
+*Building secure systems. Exploring intelligent technologies. Solving real-world problems.*
